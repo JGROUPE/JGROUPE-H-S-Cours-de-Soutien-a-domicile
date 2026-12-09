@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="H S Académie — cours de soutien scolaire à domicile en français, arabe et anglais.">
+  <title>H S Académie | Soutien scolaire à domicile</title>
+  <style>
+    :root{--navy:#142b4a;--blue:#2563a6;--gold:#e9b949;--ink:#263447;--muted:#64748b;--paper:#f6f8fc;--white:#fff}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--white);line-height:1.6}
+    .topbar{background:var(--navy);color:#fff;padding:9px 6%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:14px}
+    header{position:sticky;top:0;background:#fff;z-index:5;box-shadow:0 3px 16px #142b4a12}
+    nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:11px;font-weight:800;color:var(--navy);font-size:21px}
+    .logo{width:45px;height:45px;border-radius:13px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font-weight:900;letter-spacing:-2px}
+    .navlinks{display:flex;gap:22px;align-items:center}.navlinks a{color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}.navlinks a:hover{color:var(--blue)}
+    .lang{border:1px solid #d9e1ec;border-radius:9px;padding:8px;background:#fff;color:var(--navy);font-weight:700}
+    .hero{background:linear-gradient(120deg,#102846ed,#1f5688e8),radial-gradient(circle at 80% 20%,#e9b949 0,transparent 35%);color:#fff;padding:88px 22px}
+    .hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.35fr .65fr;gap:45px;align-items:center}
+    .eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+    h1{font-size:clamp(36px,5vw,58px);line-height:1.12;margin:14px 0 20px;max-width:720px}
+    .hero p{font-size:18px;color:#e6eef8;max-width:650px}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-block;text-decoration:none;padding:13px 21px;border-radius:10px;font-weight:800}
+    .btn-gold{background:var(--gold);color:#182b43}.btn-outline{border:1px solid #ffffff90;color:#fff}
+    .hero-card{background:#ffffff12;border:1px solid #ffffff35;border-radius:22px;padding:27px;backdrop-filter:blur(5px)}
+    .hero-card strong{font-size:40px;color:var(--gold);display:block}.hero-card span{color:#e6eef8}
+    section{padding:70px 22px}.container{max-width:1120px;margin:auto}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}
+    h2{color:var(--navy);font-size:clamp(28px,4vw,38px);line-height:1.2;margin:0 0 12px}.section-head p,.muted{color:var(--muted)}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .card{padding:26px;border:1px solid #e6ebf2;border-radius:17px;background:#fff;box-shadow:0 8px 25px #142b4a08}
+    .icon{width:48px;height:48px;border-radius:14px;background:#edf4fc;display:grid;place-items:center;font-size:24px;margin-bottom:15px}
+    .card h3{color:var(--navy);margin:0 0 8px}.soft{background:var(--paper)}
+    .steps{counter-reset:step}.step{position:relative;padding-left:62px}.step:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:0;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:var(--navy);font-weight:900}
+    .contact{background:var(--navy);color:#fff}.contact h2{color:#fff}.contact .section-head p{color:#d7e2ef}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+    .contact-box{background:#ffffff10;border:1px solid #ffffff25;border-radius:17px;padding:25px}
+    .contact-box p{color:#e2eaf4}.contact-link{color:var(--gold);font-weight:800;text-decoration:none}
+    footer{background:#0c1d32;color:#cbd5e1;padding:22px;text-align:center;font-size:13px}
+    [dir="rtl"]{font-family:Tahoma,Arial,sans-serif}[dir="rtl"] .step{padding-left:0;padding-right:62px}[dir="rtl"] .step:before{left:auto;right:0}
+    @media(max-width:800px){.hero-inner,.contact-grid{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.navlinks{display:none}.hero{padding:65px 20px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><span data-i18n="topline">Cours de soutien scolaire à domicile</span><span data-i18n="topright">Français • العربية • English</span></div>
+  <header><nav>
+    <div class="brand"><div class="logo">HS</div><span>H S Académie</span></div>
+    <div class="navlinks"><a href="#about" data-i18n="navAbout">À propos</a><a href="#courses" data-i18n="navCourses">Nos cours</a><a href="#method" data-i18n="navMethod">Méthode</a><a href="#contact" data-i18n="navContact">Contact</a></div>
+    <select class="lang" id="language" aria-label="Language">
+      <option value="fr">FR</option><option value="ar">العربية</option><option value="en">EN</option>
+    </select>
+  </nav></header>
+  <main>
+    <div class="hero"><div class="hero-inner">
+      <div><div class="eyebrow" data-i18n="eyebrow">Apprendre • Progresser • Réussir</div>
+        <h1 data-i18n="heroTitle">La réussite scolaire commence à domicile.</h1>
+        <p data-i18n="heroText">H S Académie accompagne les élèves avec des cours de soutien à domicile, adaptés à leur niveau, à leurs besoins et à leur rythme.</p>
+        <div class="actions"><a class="btn btn-gold" href="#contact" data-i18n="cta">Demander des informations</a><a class="btn btn-outline" href="#courses" data-i18n="discover">Découvrir nos cours</a></div>
+      </div>
+      <div class="hero-card"><strong>3</strong><span data-i18n="languages">langues pour accompagner votre réussite : français, arabe et anglais.</span><hr style="border:0;border-top:1px solid #ffffff35;margin:22px 0"><span data-i18n="personal">Un accompagnement pédagogique adapté à chaque élève.</span></div>
+    </div></div>
+
+    <section id="about"><div class="container"><div class="section-head"><h2 data-i18n="aboutTitle">Bienvenue chez H S Académie</h2><p data-i18n="aboutText">Un accompagnement sérieux et motivant pour renforcer les acquis, mieux comprendre les leçons et gagner en confiance.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">🏠</div><h3 data-i18n="about1Title">À domicile</h3><p class="muted" data-i18n="about1Text">Des cours organisés à domicile, dans un environnement familier et rassurant.</p></article>
+        <article class="card"><div class="icon">🎯</div><h3 data-i18n="about2Title">Selon vos besoins</h3><p class="muted" data-i18n="about2Text">Un accompagnement qui tient compte du niveau et des objectifs de chaque élève.</p></article>
+        <article class="card"><div class="icon">📈</div><h3 data-i18n="about3Title">Progrès réguliers</h3><p class="muted" data-i18n="about3Text">Révision, explication, exercices et suivi pour consolider les apprentissages.</p></article>
+      </div>
+    </div></section>
+
+    <section class="soft" id="courses"><div class="container"><div class="section-head"><h2 data-i18n="coursesTitle">Nos cours de soutien</h2><p data-i18n="coursesText">Un soutien linguistique pour développer les compétences et améliorer les résultats scolaires.</p></div>
+      <div class="grid">
+        <article class="card"><div class="icon">🇫🇷</div><h3 data-i18n="french">Français</h3><p class="muted" data-i18n="frenchText">Lecture, grammaire, conjugaison, orthographe, compréhension et expression écrite.</p></article>
+        <article class="card"><div class="icon">🇲🇦</div><h3 data-i18n="arabic">اللغة العربية</h3><p class="muted" data-i18n="arabicText">القراءة، القواعد، الصرف والتحويل، التعبير الكتابي وفهم النصوص.</p></article>
+        <article class="card"><div class="icon">🇬🇧</div><h3 data-i18n="english">English</h3><p class="muted" data-i18n="englishText">Vocabulary, grammar, reading, writing, speaking and comprehension.</p></article>
+      </div>
+    </div></section>
+
+    <section id="method"><div class="container"><div class="section-head"><h2 data-i18n="methodTitle">Notre méthode</h2><p data-i18n="methodText">Des étapes simples pour apprendre avec confiance.</p></div>
+      <div class="grid">
+        <article class="card step"><h3 data-i18n="step1Title">Évaluer le niveau</h3><p class="muted" data-i18n="step1Text">Identifier les acquis et les points à renforcer.</p></article>
+        <article class="card step"><h3 data-i18n="step2Title">Expliquer et pratiquer</h3><p class="muted" data-i18n="step2Text">Revoir les notions avec des exemples et des exercices adaptés.</p></article>
+        <article class="card step"><h3 data-i18n="step3Title">Suivre les progrès</h3><p class="muted" data-i18n="step3Text">Faire le point régulièrement et ajuster le travail si nécessaire.</p></article>
+      </div>
+    </div></section>
+
+    <section class="contact" id="contact"><div class="container"><div class="section-head"><h2 data-i18n="contactTitle">Contactez H S Académie</h2><p data-i18n="contactText">Vous souhaitez connaître les disponibilités ou organiser des cours ? Contactez-nous.</p></div>
+      <div class="contact-grid"><div class="contact-box"><h3 data-i18n="talkTitle">Parlons de vos objectifs</h3><p data-i18n="talkText">Indiquez le niveau de l’élève, la matière souhaitée et votre secteur. Nous pourrons vous renseigner sur les modalités des cours.</p><p><strong data-i18n="phoneLabel">Téléphone / WhatsApp :</strong> <a class="contact-link" href="tel:+212600000000">+212 6 00 00 00 00</a></p><p><strong data-i18n="areaLabel">Zone d’intervention :</strong> <span data-i18n="areaValue">À préciser</span></p><p class="muted" style="color:#cbd5e1;font-size:13px" data-i18n="replaceNote">Remplacez le numéro et la zone par vos coordonnées réelles avant publication.</p></div>
+      <div class="contact-box"><h3 data-i18n="whyTitle">Pourquoi choisir H S Académie ?</h3><p>✓ <span data-i18n="why1">Cours à domicile</span></p><p>✓ <span data-i18n="why2">Trois langues : français, arabe et anglais</span></p><p>✓ <span data-i18n="why3">Accompagnement adapté aux besoins de l’élève</span></p><a class="btn btn-gold" href="mailto:contact@hsacademie.ma" data-i18n="emailBtn">Nous écrire</a></div></div>
+    </div></section>
+  </main>
+  <footer>© <span id="year"></span> H S Académie — <span data-i18n="footer">Tous droits réservés.</span></footer>
+<script>
+const translations={
+fr:{topline:"Cours de soutien scolaire à domicile",topright:"Français • العربية • English",navAbout:"À propos",navCourses:"Nos cours",navMethod:"Méthode",navContact:"Contact",eyebrow:"Apprendre • Progresser • Réussir",heroTitle:"La réussite scolaire commence à domicile.",heroText:"H S Académie accompagne les élèves avec des cours de soutien à domicile, adaptés à leur niveau, à leurs besoins et à leur rythme.",cta:"Demander des informations",discover:"Découvrir nos cours",languages:"langues pour accompagner votre réussite : français, arabe et anglais.",personal:"Un accompagnement pédagogique adapté à chaque élève.",aboutTitle:"Bienvenue chez H S Académie",aboutText:"Un accompagnement sérieux et motivant pour renforcer les acquis, mieux comprendre les leçons et gagner en confiance.",about1Title:"À domicile",about1Text:"Des cours organisés à domicile, dans un environnement familier et rassurant.",about2Title:"Selon vos besoins",about2Text:"Un accompagnement qui tient compte du niveau et des objectifs de chaque élève.",about3Title:"Progrès réguliers",about3Text:"Révision, explication, exercices et suivi pour consolider les apprentissages.",coursesTitle:"Nos cours de soutien",coursesText:"Un soutien linguistique pour développer les compétences et améliorer les résultats scolaires.",french:"Français",frenchText:"Lecture, grammaire, conjugaison, orthographe, compréhension et expression écrite.",arabic:"اللغة العربية",arabicText:"القراءة، القواعد، الصرف والتحويل، التعبير الكتابي وفهم النصوص.",english:"English",englishText:"Vocabulary, grammar, reading, writing, speaking and comprehension.",methodTitle:"Notre méthode",methodText:"Des étapes simples pour apprendre avec confiance.",step1Title:"Évaluer le niveau",step1Text:"Identifier les acquis et les points à renforcer.",step2Title:"Expliquer et pratiquer",step2Text:"Revoir les notions avec des exemples et des exercices adaptés.",step3Title:"Suivre les progrès",step3Text:"Faire le point régulièrement et ajuster le travail si nécessaire.",contactTitle:"Contactez H S Académie",contactText:"Vous souhaitez connaître les disponibilités ou organiser des cours ? Contactez-nous.",talkTitle:"Parlons de vos objectifs",talkText:"Indiquez le niveau de l’élève, la matière souhaitée et votre secteur. Nous pourrons vous renseigner sur les modalités des cours.",phoneLabel:"Téléphone / WhatsApp :",areaLabel:"Zone d’intervention :",areaValue:"À préciser",replaceNote:"Remplacez le numéro et la zone par vos coordonnées réelles avant publication.",whyTitle:"Pourquoi choisir H S Académie ?",why1:"Cours à domicile",why2:"Trois langues : français, arabe et anglais",why3:"Accompagnement adapté aux besoins de l’élève",emailBtn:"Nous écrire",footer:"Tous droits réservés."},
+ar:{topline:"دروس الدعم المدرسي في المنزل",topright:"الفرنسية • العربية • الإنجليزية",navAbout:"من نحن",navCourses:"دروسنا",navMethod:"منهجيتنا",navContact:"اتصل بنا",eyebrow:"نتعلم • نتقدم • ننجح",heroTitle:"النجاح الدراسي يبدأ من المنزل.",heroText:"تواكب أكاديمية H S التلاميذ من خلال دروس الدعم المنزلي، وفق مستواهم وحاجاتهم وسرعتهم في التعلم.",cta:"اطلبوا معلومات",discover:"اكتشفوا دروسنا",languages:"لغات لمواكبة نجاحكم: الفرنسية والعربية والإنجليزية.",personal:"مواكبة تربوية تناسب كل تلميذ.",aboutTitle:"مرحبا بكم في أكاديمية H S",aboutText:"مواكبة جادة ومحفزة لتعزيز المكتسبات وفهم الدروس بشكل أفضل واكتساب الثقة.",about1Title:"دروس منزلية",about1Text:"دروس في المنزل داخل محيط مألوف ومريح.",about2Title:"حسب الحاجات",about2Text:"مواكبة تراعي مستوى كل تلميذ وأهدافه.",about3Title:"تقدم مستمر",about3Text:"مراجعة وشرح وتمارين وتتبع لترسيخ التعلمات.",coursesTitle:"دروس الدعم",coursesText:"دعم لغوي لتطوير المهارات وتحسين النتائج الدراسية.",french:"اللغة الفرنسية",frenchText:"القراءة والقواعد والتصريف والإملاء وفهم النصوص والتعبير الكتابي.",arabic:"اللغة العربية",arabicText:"القراءة، القواعد، الصرف والتحويل، التعبير الكتابي وفهم النصوص.",english:"اللغة الإنجليزية",englishText:"المفردات والقواعد والقراءة والكتابة والتحدث والفهم.",methodTitle:"منهجيتنا",methodText:"خطوات بسيطة للتعلم بثقة.",step1Title:"تقييم المستوى",step1Text:"تحديد المكتسبات والنقاط التي تحتاج إلى تعزيز.",step2Title:"الشرح والتطبيق",step2Text:"مراجعة الدروس من خلال أمثلة وتمارين مناسبة.",step3Title:"تتبع التقدم",step3Text:"تقييم العمل بانتظام وتعديله عند الحاجة.",contactTitle:"تواصلوا مع أكاديمية H S",contactText:"هل ترغبون في معرفة المواعيد أو تنظيم دروس الدعم؟ اتصلوا بنا.",talkTitle:"لنتحدث عن أهدافكم",talkText:"حددوا مستوى التلميذ والمادة المطلوبة والمنطقة. سنقدم لكم معلومات حول تنظيم الدروس.",phoneLabel:"الهاتف / واتساب:",areaLabel:"منطقة التدخل:",areaValue:"تحدد لاحقا",replaceNote:"يرجى تعويض رقم الهاتف والمنطقة بمعلوماتكم الصحيحة قبل نشر الموقع.",whyTitle:"لماذا تختارون أكاديمية H S؟",why1:"دروس الدعم في المنزل",why2:"ثلاث لغات: الفرنسية والعربية والإنجليزية",why3:"مواكبة تناسب حاجات التلميذ",emailBtn:"راسلونا",footer:"جميع الحقوق محفوظة."},
+en:{topline:"At-home academic support lessons",topright:"French • Arabic • English",navAbout:"About",navCourses:"Our lessons",navMethod:"Our method",navContact:"Contact",eyebrow:"Learn • Improve • Succeed",heroTitle:"Academic success starts at home.",heroText:"H S Académie supports students with at-home lessons tailored to their level, needs and learning pace.",cta:"Request information",discover:"Explore our lessons",languages:"languages to support your success: French, Arabic and English.",personal:"Educational support adapted to every student.",aboutTitle:"Welcome to H S Académie",aboutText:"Reliable and motivating support to strengthen knowledge, understand lessons and build confidence.",about1Title:"At home",about1Text:"Lessons take place at home in a familiar and comfortable environment.",about2Title":"Tailored support",about2Text:"Support that takes each student's level and goals into account.",about3Title":"Steady progress",about3Text:"Revision, explanations, exercises and follow-up to reinforce learning.",coursesTitle:"Our support lessons",coursesText:"Language support to develop skills and improve academic results.",french:"French",frenchText:"Reading, grammar, conjugation, spelling, comprehension and writing.",arabic:"Arabic",arabicText:"Reading, grammar, morphology, writing and text comprehension.",english:"English",englishText:"Vocabulary, grammar, reading, writing, speaking and comprehension.",methodTitle:"Our method",methodText:"Simple steps to learn with confidence.",step1Title:"Assess the level",step1Text:"Identify strengths and areas that need improvement.",step2Title:"Explain and practise",step2Text:"Review concepts with examples and suitable exercises.",step3Title":"Track progress",step3Text:"Review progress regularly and adjust the learning plan when needed.",contactTitle:"Contact H S Académie",contactText:"Would you like to check availability or arrange lessons? Get in touch.",talkTitle:"Let's discuss your goals",talkText:"Tell us the student's level, preferred subject and area. We can explain how lessons are organised.",phoneLabel:"Phone / WhatsApp:",areaLabel:"Service area:",areaValue:"To be confirmed",replaceNote:"Replace the phone number and service area with your real details before publishing.",whyTitle:"Why choose H S Académie?",why1:"At-home lessons",why2:"Three languages: French, Arabic and English",why3:"Support tailored to each student's needs",emailBtn:"Email us",footer:"All rights reserved."}
+};
+const selector=document.getElementById('language');
+function setLanguage(lang){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.querySelectorAll('[data-i18n]').forEach(el=>{const key=el.dataset.i18n;if(translations[lang][key])el.textContent=translations[lang][key];});}
+selector.addEventListener('change',e=>setLanguage(e.target.value));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
